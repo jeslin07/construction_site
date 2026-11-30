@@ -1,4 +1,10 @@
-import { demoImages } from './projects'
-export type GalleryItem = { id: string; src: string; alt: string; category: string; placeholder: boolean; type?: 'image' | 'video'; poster?: string }
-export const galleryItems: GalleryItem[] = demoImages.map((src, index) => ({ id: `demo-${index + 1}`, src, alt: 'Temporary architectural stock photograph, not a WINSTAR project', category: ['Staircases', 'Structural Steel', 'Fabrication', 'Workshop'][index], placeholder: true, type: 'image' }))
-// Add local video entries with type: 'video' and a poster path. Controls and lazy loading are built into the gallery.
+import type { GalleryItem } from './gallery-types'
+
+export const galleryItems: GalleryItem[] = [
+  { id: 'staircase-overview', src: '/assets/gallery/spiral-staircase-overview.webp', alt: 'Full view of a sculptural spiral staircase in a residential interior', text: 'Spiral staircase', description: 'An overhead view shows the stair’s curved metal stringer, timber treads, and glass balustrade.', category: 'Staircases', placeholder: false, type: 'image' },
+  { id: 'curved-staircase', src: '/assets/gallery/curved-staircase-interior.webp', alt: 'Curved staircase sweeping through a bright interior', text: 'Curved staircase', description: 'A wide view of the curved stair and its glass guard in a finished interior.', category: 'Staircases', placeholder: false, type: 'image' },
+  { id: 'staircase-detail', src: '/assets/gallery/staircase-detail.webp', alt: 'Curving stair flight with metal stringer and timber treads', text: 'Staircase detail', description: 'The sweeping metal stringer traces a curved flight of timber treads.', category: 'Staircases', placeholder: false, type: 'image' },
+  { id: 'sculptural-staircase-living', src: '/assets/gallery/sculptural-staircase-living.webp', alt: 'Sculptural curved staircase with timber treads and glass balustrade in a living space', text: 'Sculptural staircase', description: 'A wide interior view of the curved metal stringer, timber treads and glass balustrade.', category: 'Staircases', placeholder: false, type: 'image' },
+  { id: 'curved-roof-exterior', src: '/assets/gallery/curved-roof-exterior.webp', alt: 'Curved-roof building facade with glazed windows, brick-paved forecourt and parked vintage car', text: 'Curved-roof exterior', description: 'A sweeping roofline and glazed facade frame a sunlit, brick-paved entrance.', category: 'Exterior', placeholder: false, type: 'image' },
+  { id: 'high-rise-site', src: '/assets/gallery/high-rise-site.webp', alt: 'Tower crane above a reinforced concrete deck during high-rise construction', text: 'High-rise site works', description: 'A tower crane overlooks a reinforced deck and the surrounding city during construction.', category: 'Installation', placeholder: false, type: 'image' },
+]

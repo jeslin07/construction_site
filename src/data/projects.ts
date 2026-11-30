@@ -1,9 +1,33 @@
 export type Project = { id: string; title: string; category: string; location: string; description: string; coverImage: string; images: string[]; videos: string[]; placeholder: boolean }
-// Deliberately empty: no project photography or verified project details were supplied.
-export const projects: Project[] = []
+
+// Project titles and descriptions stay factual; no client, site name, or location was provided.
+export const projects: Project[] = [
+  {
+    id: 'curved-staircase',
+    title: 'Curved Staircase',
+    category: 'Architectural Staircases',
+    location: 'Location not supplied',
+    description: 'A sculptural curved stair with a flowing metal stringer, timber treads, and glazed balustrade, shown from several interior viewpoints.',
+    coverImage: '/assets/gallery/staircase-detail.webp',
+    images: ['/assets/gallery/spiral-staircase-overview.webp', '/assets/gallery/curved-staircase-interior.webp'],
+    videos: [],
+    placeholder: false,
+  },
+  {
+    id: 'high-rise-site-works',
+    title: 'High-rise Site Works',
+    category: 'Installation',
+    location: 'Location not supplied',
+    description: 'A tower crane overlooks a reinforced deck and the surrounding city during construction.',
+    coverImage: '/assets/gallery/high-rise-site.webp',
+    images: [],
+    videos: [],
+    placeholder: false,
+  },
+]
+
 export const demoImages = [
-  'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85',
-  'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85',
-  'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85',
-  'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85',
+  '/assets/gallery/staircase-detail.webp',
+  '/assets/gallery/curved-staircase-interior.webp',
+  '/assets/gallery/spiral-staircase-overview.webp',
 ]
